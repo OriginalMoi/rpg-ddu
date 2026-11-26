@@ -39,11 +39,11 @@
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
         </taskproperties>
         <task id="0" uid="0a5dfdb2a4bb41b8ade1382c54cb5168" name="Aflevere" meeting="true" start="2027-02-19" duration="0" complete="0" expand="true"/>
-        <task id="1" uid="151d3a680d3c4cb6bae6114145105abd" name="Sprint 0#" meeting="false" start="2026-11-06" duration="15" complete="100" expand="true">
+        <task id="1" uid="151d3a680d3c4cb6bae6114145105abd" name="Sprint 0#" meeting="false" start="2026-11-06" duration="15" complete="78" expand="true">
             <depend id="4" type="2" difference="0" hardness="Strong"/>
             <task id="7" uid="c7db6c59c3964d33a66407e19e952402" name="Backlog" meeting="false" start="2026-11-06" duration="1" complete="100" expand="true"/>
             <task id="8" uid="f3fa2c193b8d4f40a7eb3caee11335f1" name="Teknisksetup og DoD" meeting="false" start="2026-11-06" duration="3" complete="100" expand="true"/>
-            <task id="6" uid="2c7471571c3e49968efc02ddd73bdbe9" name="MVP" meeting="false" start="2026-11-06" duration="15" complete="100" expand="true"/>
+            <task id="6" uid="2c7471571c3e49968efc02ddd73bdbe9" name="MVP" meeting="false" start="2026-11-06" duration="15" complete="73" expand="true"/>
         </task>
         <task id="4" uid="f25ef504e5914edaa5f46e52de25e70b" name="Sprint 1#" color="#ccff33" meeting="false" start="2026-11-27" duration="16" complete="0" expand="true">
             <depend id="3" type="2" difference="0" hardness="Strong"/>
