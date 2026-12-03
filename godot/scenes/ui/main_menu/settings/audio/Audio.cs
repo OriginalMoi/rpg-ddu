@@ -3,9 +3,14 @@ using System;
 
 public partial class Audio : Control
 {
+	private SaveData data;
+	private const string SECTION = "AUDIO";
+	
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
+		data = new SaveData("user://settings.cfg");
+		
 		Button upButton = GetNode<Button>("Panel/HBoxContainer/up");
 		upButton.Pressed += OnUpPressed;
 		
@@ -16,14 +21,18 @@ public partial class Audio : Control
 	
 	private void StartBus(HSlider slider, string busName) 
 	{
-		int bus = AudioServer.GetBusIndex(busName);
-		slider.Value = AudioServer.GetBusVolumeLinear(bus);
-		
 		slider.MinValue = 0;
 		slider.MaxValue = 1;
 		slider.Step = 0.01;
 		
-		slider.ValueChanged += v => AudioServer.SetBusVolumeLinear(bus, (float)v);
+		int bus = AudioServer.GetBusIndex(busName);
+		slider.Value = data.Get(SECTION, busName, 1.0f).AsSingle();
+		
+		slider.ValueChanged += v => 
+		{
+			AudioServer.SetBusVolumeLinear(bus, (float)v);
+			data.Set(SECTION, busName, (float)v);
+		};
 	}
 	
 	private void OnUpPressed() 
