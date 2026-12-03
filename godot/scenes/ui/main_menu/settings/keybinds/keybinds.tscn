@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://ben3srnvvqpai"]
+
+[ext_resource type="Script" uid="uid://bgkv63uwyv7xv" path="res://scenes/ui/main_menu/settings/keybinds/Keybinds.cs" id="1_08d4n"]
+
+[node name="keybinds" type="Control" unique_id=1521535278]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_08d4n")
+
+[node name="Panel" type="Panel" parent="." unique_id=445250719]
+layout_mode = 0
+offset_left = 391.0
+offset_top = 136.0
+offset_right = 759.0
+offset_bottom = 352.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel" unique_id=516631984]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 361.0
+offset_bottom = 40.0
+
+[node name="up" type="Button" parent="Panel/HBoxContainer" unique_id=1894879256]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "^"
+
+[node name="folder" type="Label" parent="Panel/HBoxContainer" unique_id=175180030]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "/settings/keybinds"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1069859761]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 48.0
+offset_right = 361.0
+offset_bottom = 393.0
+theme_override_constants/separation = 8
+
+[node name="up" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=2028845058]
+layout_mode = 2
+
+[node name="up_lbl" type="Label" parent="Panel/VBoxContainer/up" unique_id=223660583]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Up"
+
+[node name="spacer" type="Control" parent="Panel/VBoxContainer/up" unique_id=1492323644]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="up" type="Button" parent="Panel/VBoxContainer/up" unique_id=1287386881]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "<>"
+
+[node name="down" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=869079141]
+layout_mode = 2
+
+[node name="down_lbl" type="Label" parent="Panel/VBoxContainer/down" unique_id=1379425484]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Down"
+
+[node name="spacer" type="Control" parent="Panel/VBoxContainer/down" unique_id=243281709]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="down" type="Button" parent="Panel/VBoxContainer/down" unique_id=432645973]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "<>"
+
+[node name="left" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1954228295]
+layout_mode = 2
+
+[node name="left_lbl" type="Label" parent="Panel/VBoxContainer/left" unique_id=1573741224]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Left"
+
+[node name="spacer" type="Control" parent="Panel/VBoxContainer/left" unique_id=654994871]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="left" type="Button" parent="Panel/VBoxContainer/left" unique_id=1513571748]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "<>"
+
+[node name="right" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1009452849]
+layout_mode = 2
+
+[node name="right_lbl" type="Label" parent="Panel/VBoxContainer/right" unique_id=940868087]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Right"
+
+[node name="spacer" type="Control" parent="Panel/VBoxContainer/right" unique_id=558025620]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="right" type="Button" parent="Panel/VBoxContainer/right" unique_id=536570741]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "<>"

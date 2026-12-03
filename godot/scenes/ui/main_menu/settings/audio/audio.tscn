@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://dbneochehfl02"]
+
+[ext_resource type="Script" uid="uid://yhev8t63t7n8" path="res://scenes/ui/main_menu/settings/audio/Audio.cs" id="1_o6bju"]
+
+[node name="audio" type="Control" unique_id=2000078079]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o6bju")
+
+[node name="Panel" type="Panel" parent="." unique_id=1264464876]
+layout_mode = 0
+offset_left = 391.0
+offset_top = 136.0
+offset_right = 759.0
+offset_bottom = 352.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel" unique_id=764610464]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 361.0
+offset_bottom = 40.0
+
+[node name="up" type="Button" parent="Panel/HBoxContainer" unique_id=243092109]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "^"
+
+[node name="folder" type="Label" parent="Panel/HBoxContainer" unique_id=2019008138]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "/settings/audio"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1587103658]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 48.0
+offset_right = 361.0
+offset_bottom = 393.0
+theme_override_constants/separation = 8
+
+[node name="master_lbl" type="Label" parent="Panel/VBoxContainer" unique_id=1721830252]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Master"
+
+[node name="master" type="HSlider" parent="Panel/VBoxContainer" unique_id=479570990]
+layout_mode = 2
+
+[node name="sfx_lbl" type="Label" parent="Panel/VBoxContainer" unique_id=2023123576]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "SFX"
+
+[node name="sfx" type="HSlider" parent="Panel/VBoxContainer" unique_id=616088227]
+layout_mode = 2
+
+[node name="music_lbl" type="Label" parent="Panel/VBoxContainer" unique_id=228964601]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Music"
+
+[node name="music" type="HSlider" parent="Panel/VBoxContainer" unique_id=2133275332]
+layout_mode = 2
